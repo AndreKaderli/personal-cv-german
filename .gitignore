@@ -6,3 +6,6 @@ build/
 *.synctex.gz
 *.fls
 *.fdb_latexmk
+
+# Unterschrift nur lokal (wird ins PDF eingebettet, Bilddatei selbst nicht ins Repo)
+unterschrift.*
