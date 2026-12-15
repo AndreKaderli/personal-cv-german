@@ -10,7 +10,7 @@ Deutschsprachige Lebensläufe von Dr. André Kaderli in mehreren Varianten, alle
 | `cv/lehrauftrag-fh/` | Anfrage für ein Lehrmandat an einer Fachhochschule | 2 | `pdf/lehrauftrag-fh/Lebenslauf_Andre_Kaderli_Lehrauftrag_FH.pdf` |
 | `cv/data-ai/` | Bewerbung für Data-/AI-Rollen (Principal/Lead) | 2 | `pdf/data-ai/Lebenslauf_Andre_Kaderli_Data_AI.pdf` |
 | `cv/professur-fh/` | Bewerbung für eine FH-Professur in angewandter Mathematik (Entwurf) | 3 | `pdf/professur-fh/Lebenslauf_Andre_Kaderli_Professur_FH.pdf` |
-| `cv/dozentur-quantum-zhaw/` | Bewerbung für die Dozentur Quantencomputing/QML am IAMP der ZHAW (Entwurf) | 2 + 1 | `pdf/dozentur-quantum-zhaw/Lebenslauf_Andre_Kaderli_Dozentur_Quantum_ZHAW.pdf`, `pdf/dozentur-quantum-zhaw/Motivationsschreiben_Andre_Kaderli_Dozentur_Quantum_ZHAW.pdf` |
+| `cv/dozentur-quantum-zhaw/` | Bewerbung für die Dozentur Quantencomputing/QML am IAMP der ZHAW (Entwurf) | 2 + 1 | `pdf/dozentur-quantum-zhaw/Lebenslauf_Andre_Kaderli_Dozentur_Mathematik_ZHAW.pdf`, `pdf/dozentur-quantum-zhaw/Motivationsschreiben_Andre_Kaderli_Dozentur_Mathematik_ZHAW.pdf` |
 
 Rote, fette Angaben in `[eckigen Klammern]` sind Platzhalter (`\tbd{...}`). Sie müssen vor dem Versand ausgefüllt oder entfernt werden.
 

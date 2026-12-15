@@ -15,7 +15,7 @@ $names = @{
     'lehrauftrag-fh' = 'Lebenslauf_Andre_Kaderli_Lehrauftrag_FH.pdf'
     'data-ai'        = 'Lebenslauf_Andre_Kaderli_Data_AI.pdf'
     'professur-fh'   = 'Lebenslauf_Andre_Kaderli_Professur_FH.pdf'
-    'dozentur-quantum-zhaw' = 'Lebenslauf_Andre_Kaderli_Dozentur_Quantum_ZHAW.pdf'
+    'dozentur-quantum-zhaw' = 'Lebenslauf_Andre_Kaderli_Dozentur_Mathematik_ZHAW.pdf'
 }
 
 # Dokumente pro Variante: .tex-Basisname -> Praefix fuer den PDF-Namen
